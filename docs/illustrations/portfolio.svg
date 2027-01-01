@@ -1,0 +1,40 @@
+<svg width="800" height="500" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="poBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064E50"/>
+      <stop offset="100%" stop-color="#083d44"/>
+    </linearGradient>
+    <linearGradient id="poGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#poBg)"/>
+  <rect x="40" y="40" width="720" height="420" rx="24" fill="url(#poGlass)"/>
+  <text x="200" y="105" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.02em">Financed Emissions</text>
+  <text x="200" y="148" font-family="system-ui, sans-serif" font-size="16" fill="#12C7C4" font-weight="600">PCAF-style attribution · Scope 3 Cat 15 · DQ scoring · Financial profiles</text>
+  <!-- metrics -->
+  <g transform="translate(200, 200)">
+    <rect x="0" y="0" width="220" height="130" rx="14" fill="#0a3d44"/>
+    <text x="24" y="34" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#9bc4c9" text-transform="uppercase">Attributed via Cat 15</text>
+    <text x="24" y="62" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#ffffff">600</text>
+    <text x="90" y="68" font-family="system-ui, sans-serif" font-size="13" fill="#c9d6d9">tCO2e</text>
+    <text x="24" y="96" font-family="system-ui, sans-serif" font-size="12" fill="#8fb3b6">30.0% attribution share · DQ 2</text>
+    <text x="24" y="114" font-family="system-ui, sans-serif" font-size="12" fill="#8fb3b6">reported, unaudited emissions</text>
+  </g>
+  <g transform="translate(440, 200)">
+    <rect x="0" y="0" width="220" height="130" rx="14" fill="#0a3d44"/>
+    <text x="24" y="34" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#9bc4c9" text-transform="uppercase">Portfolio · exposures</text>
+    <text x="24" y="62" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#ffffff">1</text>
+    <text x="56" y="68" font-family="system-ui, sans-serif" font-size="13" fill="#c9d6d9">investee</text>
+    <text x="24" y="96" font-family="system-ui, sans-serif" font-size="12" fill="#8fb3b6">Masuwo Aggregates (Pvt)</text>
+    <text x="24" y="114" font-family="system-ui, sans-serif" font-size="12" fill="#8fb3b6">KSh450,000 outstanding · business loan</text>
+  </g>
+  <!-- formula strip -->
+  <g transform="translate(200, 350)">
+    <rect x="0" y="0" width="460" height="80" rx="14" fill="#0a3d44"/>
+    <text x="24" y="34" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#9bc4c9">PCAF formula</text>
+    <text x="24" y="60" font-family="'Courier New', monospace" font-size="13" fill="#a8e600">attribution = outstanding ÷ (equity + debt)</text>
+    <text x="24" y="78" font-family="system-ui, sans-serif" font-size="11" fill="#8fb3b6">Investee data requested, never invented · estimates DQ 4–5 until reported</text>
+  </g>
+</svg>

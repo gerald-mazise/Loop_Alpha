@@ -1,5 +1,7 @@
 # Loop Alpha v2 — Document-driven sustainability intelligence
 
+![Loop Alpha v2 banner](docs/banner.svg)
+
 Loop Alpha v2 is a self-contained Next.js prototype that turns a company's
 **ordinary business documents** (bills, invoices, registers, permits, logs)
 into environmental & financial intelligence — a GHG inventory, resource
@@ -115,6 +117,21 @@ Every figure in the product follows these rules:
    effluent reuse / packaging swap, derived only from approved data, 3-scenario
    NPV/IRR/payback simulator) → Projects kanban; Reports print cleanly; CSV /
    XLSX / Data Passport exports.
+
+## Platform at a glance
+
+The seven workspaces, one per connected layer:
+
+| | | |
+|---|---|---|
+| ![Welcome](docs/illustrations/welcome.svg) | ![GHG Inventory](docs/illustrations/ghg.svg) | ![Reconciliation](docs/illustrations/reconciliation.svg) |
+| **Welcome** — five-layer explainer, worked example, starter-sample loader | **GHG Inventory** — dual Scope 2, 15 categories, biogenic memo, instrument verify | **Reconciliation** — inline duplicate copy manager |
+| ![People](docs/illustrations/people.svg) | ![Portfolio](docs/illustrations/portfolio.svg) | ![Compliance](docs/illustrations/compliance.svg) |
+| **People & Accountability** — 9 roles, RACI, work queue | **Financed Emissions** — PCAF attribution, Cat 15, DQ scoring | **Compliance & Readiness** — attribute-driven register |
+| ![Reports](docs/illustrations/reports.svg) | | |
+| **Reports & Passport** — printable report, CSV/XLSX, Data Passport (.json) | | |
+
+*The illustrations follow the platform's glassmorphism design and brand palette (deep teal #064E50, turquoise #12C7C4, lime #A8E600, coral #F07867).*
 
 ## The five connected layers
 

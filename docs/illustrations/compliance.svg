@@ -1,0 +1,37 @@
+<svg width="800" height="500" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064E50"/>
+      <stop offset="100%" stop-color="#083d44"/>
+    </linearGradient>
+    <linearGradient id="cGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#cBg)"/>
+  <rect x="40" y="40" width="720" height="420" rx="24" fill="url(#cGlass)"/>
+  <text x="200" y="105" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.02em">Compliance &amp; Readiness</text>
+  <text x="200" y="148" font-family="system-ui, sans-serif" font-size="16" fill="#12C7C4" font-weight="600">Attribute-driven register · Country-change re-checks · Orientation-only summaries</text>
+  <!-- framework cards -->
+  <g transform="translate(200, 200)">
+    <rect x="0" y="0" width="220" height="120" rx="14" fill="#0a3d44"/>
+    <text x="24" y="36" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#9bc4c9">GHG Protocol Corporate + Scope 3</text>
+    <rect x="24" y="50" width="72" height="26" rx="6" fill="#a8e600" opacity="0.9"/>
+    <text x="60" y="69" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#064E50" text-anchor="middle">Applicable</text>
+    <text x="24" y="92" font-family="system-ui, sans-serif" font-size="12" fill="#8fb3b6">All entities · accounting backbone</text>
+  </g>
+  <g transform="translate(440, 200)">
+    <rect x="0" y="0" width="220" height="120" rx="14" fill="#0a3d44"/>
+    <text x="24" y="36" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#9bc4c9">Nigeria — Climate Act</text>
+    <rect x="24" y="50" width="72" height="26" rx="6" fill="#12C7C4"/>
+    <text x="60" y="69" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">Applicable</text>
+    <text x="24" y="92" font-family="system-ui, sans-serif" font-size="12" fill="#8fb3b6">Carbon budgeting · trading regs</text>
+  </g>
+  <g transform="translate(200, 340)">
+    <rect x="0" y="0" width="460" height="80" rx="14" fill="#0a3d44"/>
+    <text x="24" y="34" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#9bc4c9">Country change → Nigeria</text>
+    <text x="24" y="58" font-family="system-ui, sans-serif" font-size="12.5" fill="#c9d6d9">Register re-derives automatically · re-check task raised: <tspan fill="#f07867" font-weight="700">reg:Regulatory register re-check after country change</tspan></text>
+    <text x="24" y="76" font-family="system-ui, sans-serif" font-size="11" fill="#8fb3b6">Deadlines verified with authorities · orientation only, not legal advice</text>
+  </g>
+</svg>

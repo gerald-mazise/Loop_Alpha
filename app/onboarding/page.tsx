@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -88,7 +88,11 @@ type FormValues = z.infer<typeof formSchema>;
 const STEPS = ["Industry", "Source", "Company profile", "Document pack", "Ready"];
 
 export default function OnboardingPage() {
-  return <OnboardingInner />;
+  return (
+    <Suspense fallback={<div className="min-h-screen flex items-center justify-center"><div className="animate-pulse rounded-full h-12 w-12 bg-[#12C7C4]" /></div>}>
+      <OnboardingInner />
+    </Suspense>
+  );
 }
 
 function OnboardingInner() {

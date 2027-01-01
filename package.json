@@ -2,7 +2,25 @@
   "name": "loop-alpha-v2",
   "version": "2.0.0",
   "private": true,
-  "description": "Loop Alpha — AI-powered circular economy, sustainability & environmental business intelligence platform (document-driven prototype)",
+  "description": "Loop Alpha — document-driven sustainability intelligence platform (document-driven prototype): GHG inventory, dual Scope 2, 15 Scope 3 categories, PCAF financed emissions, regulatory intelligence, people & accountability, evidence/audit trail.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gerald-mazise/Loop_Alpha.git"
+  },
+  "homepage": "https://github.com/gerald-mazise/Loop_Alpha#readme",
+  "bugs": {
+    "url": "https://github.com/gerald-mazise/Loop_Alpha/issues"
+  },
+  "keywords": [
+    "ghg",
+    "scope-3",
+    "pcaf",
+    "sustainability",
+    "carbon-accounting",
+    "nextjs",
+    "document-driven",
+    "esg"
+  ],
   "scripts": {
     "dev": "next dev -p 3456",
     "build": "next build",

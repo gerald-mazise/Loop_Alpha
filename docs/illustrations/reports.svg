@@ -1,0 +1,32 @@
+<svg width="800" height="500" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rpBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064E50"/>
+      <stop offset="100%" stop-color="#083d44"/>
+    </linearGradient>
+    <linearGradient id="rpGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#rpBg)"/>
+  <rect x="40" y="40" width="720" height="420" rx="24" fill="url(#rpGlass)"/>
+  <text x="200" y="105" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.02em">Reports &amp; Passport</text>
+  <text x="200" y="148" font-family="system-ui, sans-serif" font-size="16" fill="#12C7C4" font-weight="600">Printable report · XLSX/CSV · Machine-readable Data Passport (.json)</text>
+  <!-- passport card -->
+  <g transform="translate(200, 200)">
+    <rect x="0" y="0" width="460" height="220" rx="16" fill="#0a3d44"/>
+    <text x="28" y="38" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#9bc4c9" text-transform="uppercase">Loop Alpha — Environmental Performance Report</text>
+    <text x="28" y="58" font-family="system-ui, sans-serif" font-size="12.5" fill="#c9d6d9">Athi Metalworks Ltd &bull; Kenya &bull; Jan–Oct 2026 &bull; synthetic demo data</text>
+    <text x="28" y="86" font-family="system-ui, sans-serif" font-size="12.5" fill="#8fb3b6">7 approved documents &bull; 24 human-approved records &bull; 0 open reconciliation</text>
+    <rect x="28" y="108" width="200" height="80" rx="10" fill="#083239"/>
+    <text x="44" y="130" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#9bc4c9" text-transform="uppercase">Scope 1 · Scope 2 · Scope 3</text>
+    <text x="44" y="150" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#ffffff">2,493.8</text>
+    <text x="106" y="154" font-family="system-ui, sans-serif" font-size="13" fill="#c9d6d9">tCO2e total</text>
+    <rect x="248" y="108" width="200" height="80" rx="10" fill="#082b31"/>
+    <text x="264" y="130" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#9bc4c9" text-transform="uppercase">Data Passport</text>
+    <text x="264" y="150" font-family="'Courier New', monospace" font-size="12" fill="#a8e600">ghg { byCat, runs, factors }</text>
+    <text x="264" y="168" font-family="system-ui, sans-serif" font-size="11" fill="#8fb3b6">Machine-readable · auditor-verifiable</text>
+  </g>
+  <text x="200" y="450" font-family="system-ui, sans-serif" font-size="12.5" fill="#12C7C4" font-weight="600">Every figure states its factor, evidence basis, and version · illustrative factors flagged</text>
+</svg>
