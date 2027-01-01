@@ -135,7 +135,7 @@ export default function CompliancePage() {
       <PageTitle
         title="Compliance & Readiness"
         subtitle="Licence validity, evidence coverage by stage, and an honest list of what blocks credible reporting today."
-        actions={<Badge tone={demoMode ? "amber" : "lime"}><Database size={11} /> {demoMode ? "Demo data â€” synthetic" : "Approved data"}</Badge>}
+        actions={<Badge tone={demoMode ? "amber" : "lime"}><Database size={11} /> {demoMode ? "Demo data — synthetic" : "Approved data"}</Badge>}
       />
 
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
@@ -239,7 +239,7 @@ export default function CompliancePage() {
 
       {licences.length > 0 && (
         <GlassCard className="mb-6">
-          <SectionHeader title="Licences & permitted activities" subtitle="Validity dates extracted from the approved documents. Nothing is assumed â€” documents without a readable date are not listed." icon={<ScrollText size={16} />} />
+          <SectionHeader title="Licences & permitted activities" subtitle="Validity dates extracted from the approved documents. Nothing is assumed — documents without a readable date are not listed." icon={<ScrollText size={16} />} />
           <div className="space-y-2.5">
             {licences.map(({ doc, expiry, daysTo }) => (
               <div key={doc.id} className="flex items-center gap-3 rounded-xl border border-[#064E50]/10 bg-white/45 px-4 py-3">
@@ -253,7 +253,7 @@ export default function CompliancePage() {
                 </span>
                 <div className="min-w-0 flex-1">
                   <div className="text-[12.5px] font-semibold text-brand-ink truncate">{doc.requirementName}</div>
-                  <div className="text-[11px] text-brand-slate/65 truncate">{doc.fileName} Â· valid to {expiry.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}</div>
+                  <div className="text-[11px] text-brand-slate/65 truncate">{doc.fileName} · valid to {expiry.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}</div>
                 </div>
                 <Badge tone={daysTo < 0 ? "coral" : daysTo < 90 ? "amber" : "lime"}>
                   {daysTo < 0 ? "Expired" : daysTo < 90 ? <><Hourglass size={11} /> due in {daysTo}d</> : <><CheckCircle2 size={11} /> valid</>}
@@ -267,7 +267,7 @@ export default function CompliancePage() {
       <GlassCard className="mb-6">
         <SectionHeader
           title="Evidence coverage by production stage"
-          subtitle="Each industry stage lists the documents a credible report needs. You can approve anything â€” but gaps stay visible."
+          subtitle="Each industry stage lists the documents a credible report needs. You can approve anything — but gaps stay visible."
           icon={<ClipboardList size={16} />}
           actions={
             <Button variant="glass" size="sm" onClick={() => router.push("/app/data")}>
@@ -300,7 +300,7 @@ export default function CompliancePage() {
                           ) : status === "evidence-only" ? (
                             <>Attached as evidence (no data extracted)</>
                           ) : (
-                            <>{docCount} doc{docCount === 1 ? "" : "s"} Â· {rowsPresent} row{rowsPresent === 1 ? "" : "s"} extracted</>
+                            <>{docCount} doc{docCount === 1 ? "" : "s"} · {rowsPresent} row{rowsPresent === 1 ? "" : "s"} extracted</>
                           )}
                         </div>
                       </div>
@@ -319,7 +319,7 @@ export default function CompliancePage() {
           icon={<Sparkles size={14} />}
           label="Credible today"
           value={fmtPct(readinessPct / 100, 0)}
-          note="Share of required evidence approved â€” reports can claim this scope."
+          note="Share of required evidence approved — reports can claim this scope."
         />
         <MiniQuality
           icon={<FileWarning size={14} />}
