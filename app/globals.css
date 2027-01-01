@@ -1,0 +1,196 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-deep: #064e50;
+  --brand-turq: #12c7c4;
+  --brand-lime: #a8e600;
+  --brand-mint: #d9f7ed;
+  --brand-white: #f8fcfb;
+  --ink: #0d2b2d;
+  --slate: #334155;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  color: var(--ink);
+  background-color: #f2fbf8;
+  background-image:
+    radial-gradient(1100px 520px at -8% -12%, rgba(217, 247, 237, 0.9), transparent 60%),
+    radial-gradient(900px 480px at 108% -6%, rgba(18, 199, 196, 0.14), transparent 55%),
+    radial-gradient(760px 460px at 50% 118%, rgba(168, 230, 0, 0.12), transparent 60%),
+    linear-gradient(180deg, #f8fcfb 0%, #f1faf7 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(18, 199, 196, 0.25);
+}
+
+/* ---------- Scrollbars ---------- */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(6, 78, 80, 0.28) transparent;
+}
+*::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+*::-webkit-scrollbar-thumb {
+  background: rgba(6, 78, 80, 0.24);
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ---------- Glass system ---------- */
+.glass {
+  background: rgba(255, 255, 255, 0.62);
+  backdrop-filter: blur(18px) saturate(1.35);
+  -webkit-backdrop-filter: blur(18px) saturate(1.35);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 12px 34px -14px rgba(6, 78, 80, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+.glass-strong {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(22px) saturate(1.4);
+  -webkit-backdrop-filter: blur(22px) saturate(1.4);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 12px 34px -14px rgba(6, 78, 80, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+.glass-rail {
+  background: linear-gradient(165deg, rgba(8, 88, 91, 0.97) 0%, rgba(4, 58, 60, 0.99) 70%, rgba(3, 48, 50, 1) 100%);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.glass-teal-panel {
+  background: linear-gradient(150deg, rgba(9, 96, 99, 0.86), rgba(5, 64, 66, 0.92));
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #f8fcfb;
+}
+
+.glass-input {
+  background: rgba(255, 255, 255, 0.68);
+  border: 1px solid rgba(6, 78, 80, 0.14);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+.glass-input:focus,
+.glass-input:focus-visible {
+  outline: none;
+  border-color: rgba(18, 199, 196, 0.75);
+  box-shadow: 0 0 0 3px rgba(18, 199, 196, 0.18);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.glossy-dot {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.85), rgba(18, 199, 196, 0.25));
+  box-shadow: 0 10px 26px -10px rgba(18, 199, 196, 0.55), inset 0 1px 2px rgba(255, 255, 255, 0.9);
+}
+
+.lime-chip {
+  background: linear-gradient(135deg, rgba(168, 230, 0, 0.18), rgba(56, 184, 74, 0.12));
+  border: 1px solid rgba(120, 180, 20, 0.28);
+}
+
+.turq-chip {
+  background: linear-gradient(135deg, rgba(18, 199, 196, 0.16), rgba(53, 214, 208, 0.10));
+  border: 1px solid rgba(18, 160, 158, 0.25);
+}
+
+.amber-chip {
+  background: rgba(244, 183, 64, 0.16);
+  border: 1px solid rgba(216, 150, 36, 0.3);
+}
+
+.coral-chip {
+  background: rgba(240, 120, 103, 0.14);
+  border: 1px solid rgba(214, 100, 86, 0.3);
+}
+
+/* Text pages */
+.page-title {
+  font-family: var(--font-jakarta), var(--font-inter), system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0d2b2d;
+}
+
+.num-tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* Drag-over state for uploads */
+.dropzone-live {
+  border-color: rgba(18, 199, 196, 0.9) !important;
+  background: rgba(18, 199, 196, 0.08) !important;
+}
+
+/* RechartsQC: keep charts crisp, disable outline artifacts */
+.recharts-wrapper:focus,
+.recharts-surface:focus {
+  outline: none;
+}
+
+/* Print: sustainability report */
+@media print {
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+  main {
+    padding: 0 !important;
+  }
+  aside,
+  nav,
+  header {
+    display: none !important;
+  }
+  .print-area {
+    padding: 10mm !important;
+  }
+  .print-bare {
+    box-shadow: none !important;
+    border: 1px solid #d4e0df !important;
+    background: #ffffff !important;
+    break-inside: avoid;
+  }
+  .print-no-break {
+    break-inside: avoid;
+  }
+  .glass {
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+  }
+}
+
+/* Small utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
