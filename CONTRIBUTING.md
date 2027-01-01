@@ -6,8 +6,8 @@ Thanks for helping make Loop Alpha better. This is a document-driven sustainabil
 
 ```bash
 # 1. Clone
-git clone https://github.com/gerald-mazise/loop-alpha-v2.git
-cd loop-alpha-v2
+git clone https://github.com/gerald-mazise/Loop_Alpha.git
+cd Loop_Alpha
 
 # 2. Install
 npm install
@@ -15,8 +15,9 @@ npm install
 # 3. Run (Windows)
 "Launch Loop Alpha.bat"       # or: npm run dev  → http://localhost:3456
 
-# 4. Typecheck
+# 4. Typecheck and build
 npm run typecheck             # tsc --noEmit — must be 0 errors
+npm run build                 # production build must complete
 ```
 
 ## Code style
@@ -37,8 +38,8 @@ npm run typecheck             # tsc --noEmit — must be 0 errors
 ## Submitting changes
 
 1. Fork the repo, create a feature branch from `main`.
-2. Run `npm run typecheck` — must be clean.
-3. Test in the browser at `http://localhost:3456` before submitting.
+2. Run `npm run typecheck` and `npm run build` — both must be clean (CI runs the same checks).
+3. Test in the browser at `http://localhost:3456` before submitting — synthetic data only.
 4. Open a pull request describing what changed and why.
 
 ## Acceptance criteria for new features
@@ -52,4 +53,4 @@ Any new workspace must show:
 
 ## Repo
 
-https://github.com/gerald-mazise/loop-alpha-v2
+https://github.com/gerald-mazise/Loop_Alpha

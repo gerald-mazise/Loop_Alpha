@@ -16,13 +16,15 @@ Loop Alpha v2 runs entirely in the browser:
 
 ## Reporting a vulnerability
 
-Email security@gerald-mazise.com (or open a private advisory on GitHub) with:
+Please report vulnerabilities privately via a
+[GitHub security advisory](https://github.com/gerald-mazise/Loop_Alpha/security/advisories/new)
+or email **gerald-mazise@users.noreply.github.com** with:
 
 - A description of the issue
 - Steps to reproduce
 - Suggested fix (if any)
 
-We will acknowledge receipt within 72 hours and keep you updated on the fix timeline.
+Please do not open a public issue for security reports. We will acknowledge receipt within 72 hours and keep you updated on the fix timeline.
 
 ## Disclaimer
 

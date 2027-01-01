@@ -2,6 +2,10 @@
   "name": "loop-alpha-v2",
   "version": "2.0.0",
   "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
   "description": "Loop Alpha — document-driven sustainability intelligence platform (document-driven prototype): GHG inventory, dual Scope 2, 15 Scope 3 categories, PCAF financed emissions, regulatory intelligence, people & accountability, evidence/audit trail.",
   "repository": {
     "type": "git",

@@ -1,0 +1,46 @@
+name: Feature request
+description: Suggest an improvement or a new capability
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. Loop Alpha has a non-negotiable **honesty contract** (evidence-backed figures, flagged illustrative factors, no OCR claims, synthetic data labelled) — proposals should respect it.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the user need or gap you ran into.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What should the platform do? Which of the five connected layers does it belong to?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Connected layer
+      options:
+        - Business Evidence
+        - Validated Intelligence
+        - Decision Intelligence
+        - People & Responsibility
+        - Action & Outcomes
+        - Documentation / Developer experience
+        - Not sure
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: Every new figure would stay traceable to evidence, with assumptions flagged.
+          required: true

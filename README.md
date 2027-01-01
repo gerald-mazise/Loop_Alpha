@@ -1,6 +1,12 @@
 # Loop Alpha v2 — Document-driven sustainability intelligence
 
-![Loop Alpha v2 banner](docs/banner.svg)
+![Loop Alpha v2 banner — Circular Economy & Sustainability Intelligence for Business](docs/banner.png)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-12C7C4.svg)](LICENSE)
+[![Next.js 15](https://img.shields.io/badge/Next.js-15-064E50.svg)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-strict-0B7285.svg)](tsconfig.json)
+[![Local-first](https://img.shields.io/badge/data-local--first%20%C2%B7%20no%20OCR-A8E600.svg)](#the-honesty-contract)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-F07867.svg)](CONTRIBUTING.md)
 
 Loop Alpha v2 is a self-contained Next.js prototype that turns a company's
 **ordinary business documents** (bills, invoices, registers, permits, logs)
@@ -10,6 +16,20 @@ opportunities — while staying **honest** about every number's provenance.
 
 It is designed for Circular Economy & Sustainability Intelligence: you supply
 the evidence, the tool does the arithmetic — and never the invention.
+
+---
+
+## Repository guide
+
+| Document | What's inside |
+|---|---|
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Architecture decision records — five layers, single GHG engine, dual Scope 2 rule, idempotency, honesty contract |
+| [docs/screenshots/](docs/screenshots) | Real captures of the running app used throughout this README |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Local setup, coding conventions, and pull-request checklist |
+| [SECURITY.md](SECURITY.md) | Local-first threat model and how to report a vulnerability |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Contributor Covenant 2.1 |
+| [CHANGELOG.md](CHANGELOG.md) | Release history |
+| [LICENSE](LICENSE) | MIT © 2026 Gerald Mazise |
 
 ---
 
@@ -100,7 +120,7 @@ Every figure in the product follows these rules:
 
 ## The workflow (7 steps)
 
-1. **Onboarding** — industry ( molds the checklist), synthetic-or-own-company profile.
+1. **Onboarding** — industry (molds the checklist), synthetic-or-own-company profile.
 2. **Data & Evidence** — staged industry checklist (DocStage 1–9); upload
    real PDF/XLSX/CSV/DOCX files or route images to manual keying; general
    inbox for anything else.
@@ -118,20 +138,26 @@ Every figure in the product follows these rules:
    NPV/IRR/payback simulator) → Projects kanban; Reports print cleanly; CSV /
    XLSX / Data Passport exports.
 
-## Platform at a glance
+## Screenshots
 
-The seven workspaces, one per connected layer:
+Real captures of the running app, seeded with the synthetic **Mavambo Foods** demo
+(click any image to open the full-resolution PNG, 1600 px wide):
 
-| | | |
-|---|---|---|
-| ![Welcome](docs/illustrations/welcome.svg) | ![GHG Inventory](docs/illustrations/ghg.svg) | ![Reconciliation](docs/illustrations/reconciliation.svg) |
-| **Welcome** — five-layer explainer, worked example, starter-sample loader | **GHG Inventory** — dual Scope 2, 15 categories, biogenic memo, instrument verify | **Reconciliation** — inline duplicate copy manager |
-| ![People](docs/illustrations/people.svg) | ![Portfolio](docs/illustrations/portfolio.svg) | ![Compliance](docs/illustrations/compliance.svg) |
-| **People & Accountability** — 9 roles, RACI, work queue | **Financed Emissions** — PCAF attribution, Cat 15, DQ scoring | **Compliance & Readiness** — attribute-driven register |
-| ![Reports](docs/illustrations/reports.svg) | | |
-| **Reports & Passport** — printable report, CSV/XLSX, Data Passport (.json) | | |
+| | |
+|---|---|
+| [![Welcome — five-layer explainer, worked example, starter-sample loader](docs/screenshots/welcome.png)](docs/screenshots/welcome.png) | [![Overview — KPIs, scope donut, monthly trend, evidence-backed insights](docs/screenshots/overview.png)](docs/screenshots/overview.png) |
+| **Welcome** — five-layer explainer, worked example, starter-sample loader | **Overview** — scope donut, monthly trend and the live decision layer |
+| [![GHG Inventory — dual Scope 2, 15 Scope 3 categories, biogenic memo](docs/screenshots/ghg.png)](docs/screenshots/ghg.png) | [![Reconciliation — bill-vs-register conflicts side by side](docs/screenshots/reconciliation.png)](docs/screenshots/reconciliation.png) |
+| **GHG Inventory** — dual Scope 2, 15 Scope 3 categories, biogenic memo, instrument verify | **Reconciliation** — conflicting documents side by side; never averaged or silently picked |
+| [![Data & Evidence — staged checklist, uploads, review and approval](docs/screenshots/data-evidence.png)](docs/screenshots/data-evidence.png) | [![People & Accountability — roles, RACI matrix, live work queue](docs/screenshots/people.png)](docs/screenshots/people.png) |
+| **Data & Evidence** — staged checklist, upload pipeline, human review and approval | **People & Accountability** — team roster, 9 role mandates, RACI matrix, work queue |
+| [![Financed Emissions — PCAF-style attribution, Cat 15, DQ scoring](docs/screenshots/portfolio.png)](docs/screenshots/portfolio.png) | [![Compliance & Readiness — attribute-driven regulatory register](docs/screenshots/compliance.png)](docs/screenshots/compliance.png) |
+| **Financed Emissions** — PCAF-style attribution (600 tCO₂e, 30.0% share, DQ 2), Cat 15 | **Compliance & Readiness** — attribute-driven regulatory register and evidence coverage |
+| [![Reports & Passport — printable report, XLSX/CSV, Data Passport](docs/screenshots/reports.png)](docs/screenshots/reports.png) | |
+| **Reports & Passport** — printable report, XLSX / CSV, machine-readable Data Passport (.json) | |
 
-*The illustrations follow the platform's glassmorphism design and brand palette (deep teal #064E50, turquoise #12C7C4, lime #A8E600, coral #F07867).*
+*All screenshots are synthetic demo data, badged "Demo data — synthetic" in the UI, and follow the
+brand palette: deep teal `#064E50`, turquoise `#12C7C4`, lime `#A8E600`, coral `#F07867`.*
 
 ## The five connected layers
 
@@ -309,5 +335,9 @@ trail. Honest and auditable.
     (`reg:Regulatory register re-check after country change:0`).
   - **F — landing**: five-layer explainer, worked-example chain and the
     starter-sample control verified present and readable.
-- Known cosmetic note: the in-app Review pane captures require the desktop
-  window visible; QA was executed via DOM/a11y reads, which are stricter.
+- **Screenshots** (`docs/screenshots/`) are real 1600 px captures of the running
+  app seeded with the Mavambo Foods demo, taken with headless Chrome over the
+  DevTools Protocol; the portfolio capture follows acceptance test **C**
+  (financial profile enabled → Clean Africa Facility → 600 tCO₂e, 30.0%, DQ 2).
+- CI (`.github/workflows/ci.yml`) runs `npm run typecheck` and `npm run build`
+  on every push and pull request.

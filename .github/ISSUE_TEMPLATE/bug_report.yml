@@ -1,0 +1,66 @@
+name: Bug report
+description: Something in Loop Alpha v2 is not working as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. **Never paste real company documents, bills or confidential data** — reproduce with the synthetic demo or redact first.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug, and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. See error
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Onboarding
+        - Data & Evidence
+        - Reconciliation
+        - GHG Inventory / Emission Factors
+        - Environmental Performance / Financial Intelligence
+        - Compliance & Readiness
+        - People & Accountability
+        - Financed Emissions (Portfolio)
+        - Opportunities / Projects / Network
+        - Reports & Passport
+        - Administration / Profile
+        - Landing page / Documentation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "Windows 11 · Chrome 140 · Node 22 · npm run dev"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console errors / screenshots
+      description: Paste any browser console output or attach screenshots (synthetic data only).
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and this has not been reported yet.
+          required: true
+        - label: I used synthetic data only (no real company documents or personal data).
+          required: true
